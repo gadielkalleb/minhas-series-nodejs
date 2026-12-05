@@ -1,0 +1,4 @@
+# Classify generated artifacts and bundled third-party code.
+public/vendor/bootstrap/** linguist-vendored
+public/vendor/jquery/** linguist-vendored
+public/vendor/jquery-easing/** linguist-vendored
